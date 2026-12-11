@@ -3,7 +3,7 @@
 Generates realistic test data for [Apache Fineract](https://fineract.apache.org/) by calling its REST API.
 
 Built for:
-- **FINERACT-1238**: Automated Demo Data creation tooling (open 5 years, never built)
+- **FINERACT-1238**: Automated Demo Data creation tooling
 - **FSIP-9**: Testing MariaDB → PostgreSQL migration at scale
 
 ## Why
@@ -108,7 +108,7 @@ These don't affect migration testing — the migration cares about row counts, d
 
 ## For FSIP-9 migration testing
 
-After generating data on MariaDB, run [Abhishek's migration POC](https://github.com/Abhishek6122008/fineract-postgres-migration-poc) on it and report to dev@fineract.apache.org:
+After generating data on MariaDB, run [migration POC](https://github.com/Abhishek6122008/fineract-postgres-migration-poc) on it and report to dev@fineract.apache.org:
 - Database size (MB/GB)
 - Row counts for key tables (clients, loans, transactions, journal entries)
 - Offline copy time
